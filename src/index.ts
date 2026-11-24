@@ -13,3 +13,4 @@ export type {
   RuleTrace,
   Verdict,
 } from './types.js';
+export * from './evm/index.js';
