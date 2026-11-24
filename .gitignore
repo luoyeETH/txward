@@ -1,0 +1,20 @@
+# Dependencies
+node_modules/
+
+# Build outputs
+dist/
+dist-test/
+*.tsbuildinfo
+
+# Environment and secrets
+.env
+.env.*
+!.env.example
+
+# Logs and runtime temp files
+*.log
+npm-debug.log*
+.DS_Store
+coverage/
+tmp/
+*.tmp.jsonl
