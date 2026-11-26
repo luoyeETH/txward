@@ -20,3 +20,22 @@ export type {
   DecodedSwap,
   DecodedTransfer,
 } from './decoder.js';
+export {
+  EIP3009_TYPES,
+  NonceRegistry,
+  createEphemeralAccount,
+  generateAuthorizationNonce,
+  hashTransferWithAuthorization,
+  signTransferWithAuthorization,
+  verifyTransferWithAuthorization,
+} from './eip3009.js';
+export type {
+  Eip712Domain,
+  EphemeralWallet,
+  SignTransferAuthorizationInput,
+  SignedTransferAuthorization,
+  TransferWithAuthorizationMessage,
+  VerificationError,
+  VerifyTransferAuthorizationOptions,
+  VerifyTransferAuthorizationResult,
+} from './eip3009.js';
