@@ -18,3 +18,14 @@ export {
 } from './protocol.js';
 export { createProtectedFetch } from './client.js';
 export type { ProtectedFetchDecisionEvent, ProtectedFetchOptions } from './client.js';
+export {
+  BASE_USDC_ADDRESS,
+  MOCK_EXOTIC_ASSET_ADDRESS,
+  createDefaultMockRoutes,
+  startMockX402Server,
+} from './mock-server.js';
+export type {
+  MockX402Route,
+  MockX402ServerHandle,
+  MockX402ServerOptions,
+} from './mock-server.js';
