@@ -47,8 +47,8 @@
   ],
   "scripts": {
     "typecheck": "tsc --noEmit",
-    "build": "tsc -p tsconfig.build.json",
-    "test": "tsc && node --test dist-test/test/*.test.js",
+    "build": "tsc -p tsconfig.build.json && chmod +x dist/cli/index.js",
+    "test": "npm run build && tsc && node --test dist-test/test/*.test.js",
     "clean": "rm -rf dist dist-test"
   },
   "dependencies": {
