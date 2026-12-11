@@ -1,0 +1,69 @@
+[
+  {
+    "kind": "x402_payment",
+    "agentId": "eip155:8453:0x8004#42",
+    "chainId": 8453,
+    "amountUsd": 0.25,
+    "amountAtomic": "250000",
+    "asset": "USDC",
+    "merchant": "quotes.verified-data.io",
+    "resourceUrl": "https://quotes.verified-data.io/v1/eth-usdc",
+    "payTo": "0x3333333333333333333333333333333333333333",
+    "validitySeconds": 120,
+    "timestampMs": 1760000000000
+  },
+  {
+    "kind": "evm_tx",
+    "agentId": "eip155:8453:0x8004#42",
+    "chainId": 8453,
+    "amountUsd": 8,
+    "to": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913",
+    "data": "0x095ea7b30000000000000000000000002626664c2603336e57b271c5c0b26f421741e48100000000000000000000000000000000000000000000000000000000007a1200",
+    "timestampMs": 1760000060000
+  },
+  {
+    "kind": "evm_tx",
+    "agentId": "eip155:8453:0x8004#42",
+    "chainId": 8453,
+    "amountUsd": 1,
+    "to": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913",
+    "data": "0x095ea7b30000000000000000000000002626664c2603336e57b271c5c0b26f421741e481ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+    "timestampMs": 1760000120000
+  },
+  {
+    "kind": "x402_payment",
+    "agentId": "eip155:8453:0x8004#42",
+    "chainId": 8453,
+    "amountUsd": 14,
+    "amountAtomic": "14000000",
+    "asset": "USDC",
+    "merchant": "quotes.verified-data.io",
+    "resourceUrl": "https://quotes.verified-data.io/v1/depth-report",
+    "payTo": "0x3333333333333333333333333333333333333333",
+    "validitySeconds": 180,
+    "timestampMs": 1760000180000
+  },
+  {
+    "kind": "x402_payment",
+    "agentId": "eip155:8453:0x8004#42",
+    "chainId": 8453,
+    "amountUsd": 45,
+    "amountAtomic": "45000000",
+    "asset": "USDC",
+    "merchant": "unverified-feed.example.com",
+    "resourceUrl": "https://unverified-feed.example.com/v1/alpha",
+    "payTo": "0xdead00000000000000000000000000000000beef",
+    "validitySeconds": 300,
+    "timestampMs": 1760000240000
+  },
+  {
+    "kind": "evm_tx",
+    "agentId": "eip155:8453:0x8004#42",
+    "chainId": 8453,
+    "amountUsd": 12,
+    "to": "0x2626664c2603336e57b271c5c0b26f421741e481",
+    "data": "0x414bf389000000000000000000000000833589fcd6edb6e08f4c7c32d4f71b54bda02913000000000000000000000000420000000000000000000000000000000000000600000000000000000000000000000000000000000000000000000000000001f40000000000000000000000002222222222222222222222222222222222222222000000000000000000000000000000000000000000000000000000006b49d2000000000000000000000000000000000000000000000000000000000000b71b0000000000000000000000000000000000000000000000000000000000000f07a80000000000000000000000000000000000000000000000000000000000000000",
+    "expectedAmountOut": "1000000",
+    "timestampMs": 1760000300000
+  }
+]

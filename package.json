@@ -49,6 +49,8 @@
     "typecheck": "tsc --noEmit",
     "build": "tsc -p tsconfig.build.json && chmod +x dist/cli/index.js",
     "test": "npm run build && tsc && node --test dist-test/test/*.test.js",
+    "example:x402": "tsc && node dist-test/examples/x402-demo.js",
+    "example:diff": "tsc && node dist-test/examples/policy-diff-demo.js",
     "clean": "rm -rf dist dist-test"
   },
   "dependencies": {

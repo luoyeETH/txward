@@ -1,0 +1,53 @@
+version: "1"
+name: strict-agent
+description: Production-grade deterministic guardrails for autonomous DeFi and x402 agents on Base
+defaultAction: deny
+
+chains:
+  allow:
+    - 8453
+    - 84532
+
+limits:
+  perTxUsd: 25
+  hourlyUsd: 50
+  dailyUsd: 150
+  sessionUsd: 250
+  escalateAboveUsd: 10
+
+evm:
+  allowedContracts:
+    - "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913" # Base USDC
+    - "0x2626664c2603336E57B271c5C0b26F421741e481" # Uniswap V3 SwapRouter02 (Base)
+    - "0x4200000000000000000000000000000000000006" # Base WETH
+  allowedSelectors:
+    - "0x095ea7b3" # approve(address,uint256)
+    - "0xa9059cbb" # transfer(address,uint256)
+    - "0x38ed1739" # swapExactTokensForTokens(...)
+    - "0x414bf389" # exactInputSingle((...))
+    - "0x2e1a7d4d" # withdraw(uint256)
+  allowedRecipients:
+    - "0x2222222222222222222222222222222222222222" # Treasury vault
+    - "0x3333333333333333333333333333333333333333" # Approved x402 merchant sink
+  allowedSpenders:
+    - "0x2626664c2603336E57B271c5C0b26F421741e481"
+  allowUnknownSelectors: false
+  blockInfiniteApproval: true
+  maxApprovalAmount: "25000000" # 25 USDC (6 decimals)
+  maxSlippageBps: 100 # 1.00% max slippage
+  maxNativeValueWei: "50000000000000000" # 0.05 ETH
+
+x402:
+  allowedMerchants:
+    - "127.0.0.1"
+    - "localhost"
+    - "*.verified-data.io"
+  allowedAssets:
+    - "USDC"
+  maxPaymentUsd: 15
+  maxValiditySeconds: 300
+  requireHttps: true
+  allowLocalhostHttp: true
+
+escalation:
+  escalateAboveSlippageBps: 75

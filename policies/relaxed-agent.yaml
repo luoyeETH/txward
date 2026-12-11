@@ -1,0 +1,30 @@
+version: "1"
+name: relaxed-agent
+description: Permissive sandbox policy for policy-diff comparison and staging replay
+defaultAction: escalate
+
+chains:
+  allow:
+    - 8453
+    - 84532
+    - 1
+
+limits:
+  perTxUsd: 150
+  hourlyUsd: 400
+  dailyUsd: 1000
+  escalateAboveUsd: 75
+
+evm:
+  allowUnknownSelectors: false
+  blockInfiniteApproval: true
+  maxApprovalAmount: "250000000" # 250 USDC
+  maxSlippageBps: 300 # 3.00% max slippage
+
+x402:
+  allowedAssets:
+    - "USDC"
+    - "USDT"
+  maxPaymentUsd: 100
+  maxValiditySeconds: 600
+  requireHttps: false
