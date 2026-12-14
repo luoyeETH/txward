@@ -1,0 +1,45 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  verify:
+    name: Typecheck, Build & Test (Node 24)
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js 24
+        uses: actions/setup-node@v4
+        with:
+          node-version: 24
+          cache: npm
+
+      - name: Install dependencies
+        run: npm ci
+
+      - name: Typecheck
+        run: npm run typecheck
+
+      - name: Build
+        run: npm run build
+
+      - name: Run unit, E2E, and adversarial security tests
+        run: npm test
+
+      - name: CLI smoke checks
+        run: |
+          node dist/cli/index.js demo-x402 --json > /dev/null
+          node dist/cli/index.js verify-ledger --ledger examples/fixtures/sample-ledger.jsonl
+          node dist/cli/index.js diff-policy \
+            --base policies/relaxed-agent.yaml \
+            --candidate policies/strict-agent.yaml \
+            --input examples/fixtures/sample-ledger.jsonl
