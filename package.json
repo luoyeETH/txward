@@ -1,6 +1,6 @@
 {
   "name": "txward",
-  "version": "0.1.0",
+  "version": "0.3.0",
   "description": "Deterministic x402 payment, EVM calldata & ERC-8004 policy firewall for AI agents",
   "type": "module",
   "license": "MIT",

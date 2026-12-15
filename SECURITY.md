@@ -17,7 +17,9 @@ Security-sensitive surfaces include:
 
 | Version | Supported |
 | ------- | --------- |
-| 0.1.x   | Yes       |
+| 0.3.x   | Yes       |
+| 0.2.x   | Security fixes |
+| < 0.2   | No        |
 
 ## Reporting a Vulnerability
 

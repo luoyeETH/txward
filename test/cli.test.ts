@@ -21,7 +21,7 @@ function runCliProc(args: string[], input?: string) {
 describe('txward CLI end-to-end', () => {
   it('prints help and version cleanly', () => {
     const ver = execFileSync(process.execPath, [CLI_ENTRY, '--version'], { encoding: 'utf8' });
-    assert.match(ver.trim(), /^txward 0\.1\.0$/);
+    assert.match(ver.trim(), /^txward 0\.3\.0$/);
 
     const help = runCliProc(['--help']);
     assert.equal(help.status, 0);

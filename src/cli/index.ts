@@ -25,7 +25,7 @@ import {
   renderTable,
 } from './format.js';
 
-const VERSION = '0.1.0';
+const VERSION = '0.3.0';
 
 const DEFAULT_DEMO_POLICY_YAML = `
 version: "1"
