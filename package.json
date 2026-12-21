@@ -3,7 +3,7 @@
   "version": "0.3.0",
   "description": "Deterministic x402 payment, EVM calldata & ERC-8004 policy firewall for AI agents",
   "type": "module",
-  "license": "MIT",
+  "license": "SEE LICENSE IN LICENSE",
   "author": "luoyeETH <dev@luoye.de>",
   "repository": {
     "type": "git",
